@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mariz D. Camarines - System Analyst</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .portfolio-card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin: 20px 0;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+
+        .header h2 {
+            font-size: 1.2em;
+            opacity: 0.9;
+            font-weight: 400;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h3 {
+            font-size: 1.5em;
+            color: #4facfe;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .about-text {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .info-card {
+            background: #f8f9ff;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 4px solid #4facfe;
+        }
+
+        .info-card h4 {
+            color: #4facfe;
+            margin-bottom: 15px;
+            font-size: 1.2em;
+        }
+
+        .skills-list, .contact-list {
+            list-style: none;
+        }
+
+        .skills-list li, .contact-list li {
+            padding: 8px 0;
+            color: #666;
+        }
+
+        .skills-list li::before {
+            content: "▶ ";
+            color: #4facfe;
+            font-weight: bold;
+        }
+
+        .contact-list li::before {
+            content: "📍 ";
+            margin-right: 10px;
+        }
+
+        .contact-list li:nth-child(2)::before {
+            content: "📞 ";
+        }
+
+        .contact-list li:nth-child(3)::before {
+            content: "✉️ ";
+        }
+
+        .achievement-badge {
+            display: inline-block;
+            background: linear-gradient(45deg, #ffd89b 0%, #19547b 100%);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .project-highlight {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .project-highlight h4 {
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+
+        .certificates {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .cert-tag {
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 8px 15px;
+            border-radius: 15px;
+            font-size: 0.9em;
+            border: 1px solid #bbdefb;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 20px;
+            }
+            
+            .header h1 {
+                font-size: 2em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .info-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="portfolio-card">
+            <div class="header">
+                <img src="shang.jpg".jpg" class="profile-img">
+                <h1>MARIZ D. CAMARINES</h1>
+                <h2>Digital Portfolio</h2>
+            </div>
+
+            <div class="content">
+                <div class="section">
+                    <h3>About Me</h3>
+                    <p class="about-text">
+                        Fresh Bachelor of Science in Information Technology graduate with a strong passion for technology and leadership. 
+                        Highly motivated, adaptable, and eager to begin a career in the tech industry. Equipped with solid problem-solving 
+                        skills, a team-oriented mindset, and a willingness to learn and grow. Ready to contribute to organizational success 
+                        through dedication, clear communication, and continuous improvement.
+                    </p>
+                    <div class="achievement-badge">🏆 Honors Day Silver Awardee</div>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <h4>Skills & Expertise</h4>
+                        <ul class="skills-list">
+                            <li>Leadership Skills</li>
+                            <li>System Analysis and Design</li>
+                            <li>Requirements Gathering</li>
+                            <li>Project Planning and Coordination</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>Contact Information</h4>
+                        <ul class="contact-list">
+                            <li>Purok Buri Barangay Napoles<br>Bago City, Negros Occidental</li>
+                            <li>09305766821</li>
+                            <li>marisyadoctora@gmail.com</li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>Education</h4>
+                        <p><strong>Bachelor of Science in Information Technology</strong></p>
+                        <p>STI West Negros University</p>
+                        <p class="about-text" style="margin-top: 15px; font-size: 1em;">2025-2026</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h4>Certifications</h4>
+                        <div class="certificates">
+                            <div class="cert-tag">Mastering Figma: Design to Prototypes</div>
+                            <div class="cert-tag">Design Principles: UI Crafting</div>
+                            <div class="cert-tag">Modi Mastery: Modular Robotics</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <h3>Featured Project</h3>
+                    <div class="project-highlight">
+                        <h4>📊 Capstone Project - System Analyst</h4>
+                        <p>
+                            Led the system analysis for our capstone project, where I gathered and analyzed system requirements, 
+                            created comprehensive system diagrams, and collaborated closely with the development team to design and 
+                            document the complete system architecture. I ensured that user needs were fully met and guided the 
+                            development process from initial planning through to testing phases. This experience strengthened my 
+                            analytical skills, communication abilities, and teamwork capabilities.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
